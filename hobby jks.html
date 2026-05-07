@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Jasa Livery Mobil Bandung | Desain Custom Profesional - Galery JKS</title>
+<meta name="description" content="Galery JKS — Jasa livery mobil custom Bandung. Desain profesional, presisi tinggi. Konsultasi gratis via WhatsApp!"/>
+<meta name="keywords" content="jasa bikin livery, livery mobil custom, custom livery mobil bandung"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+/* =============================================
+   ROOT — Edit warna & variabel utama di sini
+   ============================================= */
+:root {
+  --bg:        #050508;
+  --surface:   rgba(255,255,255,0.04);
+  --border:    rgba(255,255,255,0.07);
+  --red:       #FF1A35;
+  --red-glow:  rgba(255,26,53,0.35);
+  --red-soft:  rgba(255,26,53,0.12);
+  --white:     #ffffff;
+  --muted:     rgba(255,255,255,0.45);
+  --muted2:    rgba(255,255,255,0.15);
+  --font-head: 'Syne', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --radius:    16px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--white);font-family:var(--font-body);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+::-webkit-scrollbar{width:3px}
+::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{background:var(--red);border-radius:2px}
+
+/* Grain texture */
+body::before{content:'';position:fixed;inset:0;z-index:0;opacity:.03;pointer-events:none;
+background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+background-size:200px}
+
+/* Ambient blobs */
+.amb{position:fixed;pointer-events:none;z-index:0;border-radius:50%;filter:blur(120px)}
+.amb-1{width:700px;height:700px;top:-200px;left:-200px;background:radial-gradient(circle,rgba(255,26,53,.12),transparent 70%);animation:fa 14s ease-in-out infinite alternate}
+.amb-2{width:500px;height:500px;bottom:10%;right:-100px;background:radial-gradient(circle,rgba(255,26,53,.08),transparent 70%);animation:fa 18s ease-in-out infinite alternate-reverse}
+.amb-3{width:350px;height:350px;top:50%;left:40%;background:radial-gradient(circle,rgba(100,30,220,.05),transparent 70%);animation:fa 22s ease-in-out infinite alternate}
+@keyframes fa{from{transform:translate(0,0) scale(1)}to{transform:translate(40px,30px) scale(1.1)}}
+
+/* Utility */
+.z2{position:relative;z-index:2}
+.pad{padding:clamp(5rem,10vh,9rem) 5vw}
+.glass{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
+
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:.68rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--red);border:1px solid rgba(255,26,53,.3);background:var(--red-soft);padding:.3rem .9rem;border-radius:100px;margin-bottom:1.4rem}
+.tag::before{content:'';width:5px;height:5px;background:var(--red);border-radius:50%;animation:blink 1.8s infinite;flex-shrink:0}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.2}}
+
+h2.display{font-family:var(--font-head);font-size:clamp(2.4rem,5vw,4rem);font-weight:800;line-height:1.05;letter-spacing:-.02em;margin-bottom:1.2rem}
+h2.display em{font-style:normal;color:var(--red)}
+.body-muted{font-size:.95rem;line-height:1.75;color:var(--muted);max-width:480px}
+
+/* =============================================
+   NAVBAR
+   ============================================= */
+#nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1.4rem 5vw;display:flex;align-items:center;justify-content:space-between;transition:background .4s,border-color .4s}
+#nav.solid{background:rgba(5,5,8,.88);border-bottom:1px solid var(--border);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
+.logo{font-family:var(--font-head);font-size:1.35rem;font-weight:800;letter-spacing:-.02em;text-decoration:none;color:var(--white)}
+.logo span{color:var(--red)}
+.nav-links{display:flex;gap:2.5rem;list-style:none}
+.nav-links a{font-size:.8rem;font-weight:500;letter-spacing:.04em;color:var(--muted);text-decoration:none;transition:color .2s}
+.nav-links a:hover{color:var(--white)}
+/* Ubah href nomor WA navbar */
+.nav-wa{display:inline-flex;align-items:center;gap:.5rem;font-size:.78rem;font-weight:600;letter-spacing:.04em;color:var(--white);background:var(--red);border:none;border-radius:100px;padding:.55rem 1.4rem;text-decoration:none;cursor:pointer;transition:box-shadow .25s,transform .15s;white-space:nowrap}
+.nav-wa:hover{box-shadow:0 0 24px var(--red-glow);transform:translateY(-1px)}
+.nav-wa svg{width:15px;height:15px;fill:currentColor}
+.burger{display:none;flex-direction:column;gap:5px;cursor:pointer;z-index:101;background:none;border:none;padding:4px}
+.burger span{width:22px;height:1.5px;background:var(--white);display:block;transition:.3s}
+
+/* =============================================
+   HERO
+   ============================================= */
+#hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:140px 5vw 100px;position:relative;overflow:hidden}
+
+/* === GANTI URL FOTO HERO DI SINI (hero-bg > background) === */
+.hero-bg{position:absolute;inset:0;z-index:0;
+background:
+  linear-gradient(to bottom,rgba(5,5,8,.45) 0%,rgba(5,5,8,.65) 50%,rgba(5,5,8,1) 100%),
+  linear-gradient(to right,rgba(5,5,8,.3),transparent 60%),
+  url('https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=1920&q=90') center/cover no-repeat;
+transform:scale(1.05);animation:hzoom 12s ease-out forwards}
+/* ============================================================ */
+@keyframes hzoom{from{transform:scale(1.05)}to{transform:scale(1)}}
+
+.hero-content{position:relative;z-index:2;max-width:820px}
+.hero-h1{font-family:var(--font-head);font-size:clamp(3rem,7.5vw,7rem);font-weight:800;line-height:1;letter-spacing:-.03em;margin-bottom:1.5rem}
+.hero-h1 em{font-style:normal;color:var(--red)}
+.hero-h1 .ghost{-webkit-text-stroke:1px rgba(255,255,255,.2);color:transparent}
+
+.hero-pills{display:flex;justify-content:center;gap:.6rem;flex-wrap:wrap;margin-bottom:2.8rem}
+.pill{font-size:.72rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--border);border-radius:100px;padding:.35rem 1rem;color:var(--muted);background:var(--surface);backdrop-filter:blur(10px)}
+.pill.hot{border-color:rgba(255,26,53,.4);color:var(--red);background:var(--red-soft)}
+
+.hero-cta{display:flex;justify-content:center;align-items:center;gap:1rem;flex-wrap:wrap}
+
+/* Primary glow button */
+.btn-glow{display:inline-flex;align-items:center;gap:.7rem;font-family:var(--font-body);font-size:.88rem;font-weight:600;letter-spacing:.04em;color:var(--white);background:var(--red);border-radius:100px;padding:.9rem 2.2rem;text-decoration:none;border:none;cursor:pointer;position:relative;overflow:hidden;transition:box-shadow .3s,transform .15s}
+.btn-glow::before{content:'';position:absolute;inset:0;background:linear-gradient(120deg,transparent 30%,rgba(255,255,255,.18) 50%,transparent 70%);transform:translateX(-100%);transition:transform .5s}
+.btn-glow:hover{box-shadow:0 0 40px var(--red-glow),0 0 80px rgba(255,26,53,.15);transform:translateY(-2px)}
+.btn-glow:hover::before{transform:translateX(100%)}
+.btn-glow svg{width:18px;height:18px;fill:currentColor;flex-shrink:0}
+
+.btn-ghost{display:inline-flex;align-items:center;gap:.6rem;font-size:.88rem;font-weight:500;color:var(--muted);background:transparent;border:1px solid var(--border);border-radius:100px;padding:.9rem 2rem;text-decoration:none;cursor:pointer;transition:color .2s,border-color .2s}
+.btn-ghost:hover{color:var(--white);border-color:rgba(255,255,255,.25)}
+
+/* Stats bar */
+.hero-stats{position:absolute;bottom:2.5rem;left:0;right:0;z-index:2;display:flex;justify-content:center;gap:4vw;flex-wrap:wrap;padding:0 5vw}
+.stat-item{text-align:center}
+.stat-num{font-family:var(--font-head);font-size:clamp(1.6rem,3vw,2.2rem);font-weight:800;color:var(--white);letter-spacing:-.02em}
+.stat-num span{color:var(--red)}
+.stat-label{font-size:.68rem;color:var(--muted);letter-spacing:.12em;text-transform:uppercase;margin-top:.2rem}
+.sdiv{width:1px;height:36px;background:var(--border);align-self:center}
+
+.scroll-arr{position:absolute;bottom:2rem;right:5vw;z-index:2;animation:bounce 2.2s ease-in-out infinite}
+.scroll-arr svg{width:18px;height:18px;stroke:var(--muted);fill:none}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
+
+/* =============================================
+   MARQUEE
+   ============================================= */
+.marquee-strip{position:relative;z-index:2;overflow:hidden;border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:1rem 0;background:rgba(255,26,53,.02)}
+.marquee-inner{display:flex;gap:3rem;width:max-content;animation:mq 22s linear infinite}
+.mitem{font-family:var(--font-head);font-size:.8rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted2);white-space:nowrap;display:flex;align-items:center;gap:1.5rem}
+.mitem em{font-style:normal;color:var(--red);font-size:.5rem}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* =============================================
+   PORTFOLIO
+   ============================================= */
+#portfolio{padding:clamp(5rem,10vh,9rem) 0;position:relative;z-index:2}
+.port-hd{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:2rem;padding:0 5vw;margin-bottom:3rem}
+.filter-row{display:flex;gap:.5rem;flex-wrap:wrap}
+.fpill{font-size:.72rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--border);border-radius:100px;padding:.35rem 1.1rem;background:transparent;color:var(--muted);cursor:pointer;transition:.2s}
+.fpill.active,.fpill:hover{background:var(--red);border-color:var(--red);color:var(--white)}
+
+/* Bento grid */
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-template-rows:280px 280px;gap:8px;padding:0 5vw}
+.bi:nth-child(1){grid-column:1/6;grid-row:1/2}
+.bi:nth-child(2){grid-column:6/9;grid-row:1/2}
+.bi:nth-child(3){grid-column:9/13;grid-row:1/3}
+.bi:nth-child(4){grid-column:1/4;grid-row:2/3}
+.bi:nth-child(5){grid-column:4/9;grid-row:2/3}
+.bi{position:relative;overflow:hidden;border-radius:12px;cursor:pointer;transition:opacity .35s}
+
+/* === GANTI URL FOTO PORTFOLIO DI SINI === */
+.bi:nth-child(1) .bimg{background:url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=900&q=85') center/cover}
+.bi:nth-child(2) .bimg{background:url('https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=900&q=85') center/cover}
+.bi:nth-child(3) .bimg{background:url('https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=900&q=85') center/cover}
+.bi:nth-child(4) .bimg{background:url('https://images.unsplash.com/photo-1511919884226-fd3cad34687c?w=900&q=85') center/cover}
+.bi:nth-child(5) .bimg{background:url('https://images.unsplash.com/photo-1580274455191-1c62238fa333?w=900&q=85') center/cover}
+/* ========================================= */
+
+.bimg{position:absolute;inset:0;transition:transform .7s cubic-bezier(.25,.46,.45,.94)}
+.bi:hover .bimg{transform:scale(1.07)}
+.bov{position:absolute;inset:0;background:linear-gradient(to top,rgba(5,5,8,.95) 0%,rgba(5,5,8,.1) 60%,transparent 100%);display:flex;flex-direction:column;justify-content:flex-end;padding:1.4rem;opacity:0;transition:opacity .35s}
+.bi:hover .bov{opacity:1}
+.bcat{font-size:.62rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin-bottom:.3rem}
+.bname{font-family:var(--font-head);font-size:1rem;font-weight:700;color:var(--white)}
+.bnum{position:absolute;top:1rem;left:1rem;font-family:var(--font-head);font-size:.65rem;font-weight:700;letter-spacing:.12em;color:rgba(255,255,255,.5);border:1px solid rgba(255,255,255,.12);border-radius:100px;padding:.2rem .7rem;background:rgba(5,5,8,.5);backdrop-filter:blur(8px)}
+
+/* =============================================
+   NILAI / KEUNGGULAN
+   ============================================= */
+#nilai{padding:clamp(5rem,10vh,9rem) 0;position:relative;z-index:2}
+.nilai-wrap{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center;padding:0 5vw}
+.nilai-cards{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:2.5rem}
+.ncard{padding:1.8rem;border-radius:14px;background:var(--surface);border:1px solid var(--border);transition:border-color .3s,transform .3s;position:relative;overflow:hidden}
+.ncard::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at top left,var(--red-soft),transparent 70%);opacity:0;transition:opacity .4s}
+.ncard:hover{border-color:rgba(255,26,53,.3);transform:translateY(-4px)}
+.ncard:hover::before{opacity:1}
+.ncard-icon{width:40px;height:40px;border-radius:10px;background:var(--red-soft);border:1px solid rgba(255,26,53,.2);display:flex;align-items:center;justify-content:center;margin-bottom:1.2rem;position:relative;z-index:1}
+.ncard-icon svg{width:18px;height:18px;stroke:var(--red);fill:none}
+.ncard-title{font-family:var(--font-head);font-size:.95rem;font-weight:700;margin-bottom:.4rem;position:relative;z-index:1}
+.ncard-desc{font-size:.8rem;color:var(--muted);line-height:1.6;position:relative;z-index:1}
+
+/* Foto kanan */
+.nilai-right{position:relative}
+/* === GANTI FOTO NILAI DI SINI === */
+.nilai-img{width:100%;aspect-ratio:3/4;border-radius:20px;overflow:hidden;
+background:url('https://images.unsplash.com/photo-1621905251918-48416bd8575a?w=800&q=85') center/cover;position:relative}
+/* ================================= */
+.nilai-img::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(5,5,8,.5),transparent 50%)}
+.float-badge{position:absolute;bottom:-1.5rem;left:-1.5rem;padding:1.2rem 1.6rem;border-radius:16px;background:rgba(8,8,14,.9);border:1px solid var(--border);backdrop-filter:blur(20px);z-index:2}
+.fb-num{font-family:var(--font-head);font-size:2.2rem;font-weight:800;color:var(--red);line-height:1}
+.fb-label{font-size:.7rem;color:var(--muted);letter-spacing:.1em;text-transform:uppercase;margin-top:.2rem}
+
+/* =============================================
+   PROSES KERJA
+   ============================================= */
+#proses{padding:clamp(5rem,10vh,9rem) 0;position:relative;z-index:2}
+.proses-top{text-align:center;padding:0 5vw;margin-bottom:4rem}
+.proses-top .body-muted{margin:0 auto;text-align:center}
+.steps-track{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;padding:0 5vw;position:relative}
+.steps-track::before{content:'';position:absolute;top:2rem;left:calc(5vw + 2rem);right:calc(5vw + 2rem);height:1px;background:linear-gradient(to right,var(--red),var(--border),var(--border),var(--red));z-index:0}
+.step-card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:2rem 1.5rem;text-align:center;position:relative;z-index:1;transition:border-color .3s,transform .3s,box-shadow .3s;cursor:default}
+.step-card:hover{border-color:rgba(255,26,53,.3);transform:translateY(-6px);box-shadow:0 20px 60px rgba(0,0,0,.4),0 0 30px var(--red-soft)}
+.step-dot{width:40px;height:40px;border-radius:50%;background:var(--red);display:flex;align-items:center;justify-content:center;margin:0 auto 1.4rem;font-family:var(--font-head);font-size:.8rem;font-weight:800;box-shadow:0 0 20px var(--red-glow)}
+.step-title{font-family:var(--font-head);font-size:.9rem;font-weight:700;margin-bottom:.5rem}
+.step-desc{font-size:.78rem;color:var(--muted);line-height:1.6}
+
+/* =============================================
+   TESTIMONI
+   ============================================= */
+#testimoni{padding:clamp(5rem,10vh,9rem) 0;position:relative;z-index:2}
+.testi-head{text-align:center;padding:0 5vw;margin-bottom:4rem}
+.testi-head .body-muted{margin:0 auto;text-align:center}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:0 5vw}
+.tcard{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:2rem;transition:border-color .3s,transform .3s;display:flex;flex-direction:column;gap:1.4rem}
+.tcard:hover{border-color:rgba(255,26,53,.25);transform:translateY(-4px)}
+.tcard-stars{display:flex;gap:3px}
+.tcard-stars svg{width:14px;height:14px;fill:var(--red)}
+.tcard-text{font-size:.88rem;color:rgba(255,255,255,.75);line-height:1.7;flex:1}
+.tcard-author{display:flex;align-items:center;gap:.8rem;padding-top:1.2rem;border-top:1px solid var(--border)}
+/* Ganti src foto di HTML */
+.tcard-avatar{width:40px;height:40px;border-radius:50%;object-fit:cover;border:2px solid rgba(255,26,53,.4);background:var(--surface)}
+.tcard-name{font-family:var(--font-head);font-size:.85rem;font-weight:700}
+.tcard-sub{font-size:.72rem;color:var(--muted);margin-top:.1rem}
+
+/* =============================================
+   LOKASI
+   ============================================= */
+#lokasi{padding:clamp(5rem,10vh,9rem) 0;position:relative;z-index:2}
+.lokasi-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:4vw;align-items:stretch;padding:0 5vw}
+.lokasi-info-cards{display:flex;flex-direction:column;gap:8px;margin-top:2.5rem}
+.lcard{display:flex;align-items:flex-start;gap:1rem;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:1.2rem 1.4rem;transition:border-color .3s}
+.lcard:hover{border-color:rgba(255,26,53,.25)}
+.lcard-icon{width:36px;height:36px;border-radius:8px;background:var(--red-soft);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.lcard-icon svg{width:16px;height:16px;stroke:var(--red);fill:none}
+.lcard-label{font-size:.65rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);margin-bottom:.2rem}
+.lcard-val{font-size:.88rem;color:var(--white)}
+
+/* === GANTI SRC IFRAME GOOGLE MAPS === */
+.map-box{border-radius:16px;overflow:hidden;border:1px solid var(--border);height:100%;min-height:380px}
+.map-box iframe{width:100%;height:100%;border:none;filter:grayscale(70%) brightness(.8) saturate(.4);display:block}
+/* ==================================== */
+
+/* =============================================
+   CTA FINAL
+   ============================================= */
+#cta-final{padding:clamp(5rem,12vh,10rem) 5vw;position:relative;z-index:2;text-align:center}
+.cta-card{max-width:780px;margin:0 auto;background:var(--surface);border:1px solid var(--border);border-radius:28px;padding:clamp(3rem,6vw,5rem) clamp(2rem,5vw,4rem);position:relative;overflow:hidden}
+.cta-card::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 110%,rgba(255,26,53,.15),transparent);pointer-events:none}
+.cta-card::after{content:'';position:absolute;top:0;left:50%;transform:translateX(-50%);width:300px;height:1px;background:linear-gradient(to right,transparent,var(--red),transparent)}
+.cta-card .tag{margin:0 auto 1.5rem}
+.cta-h2{font-family:var(--font-head);font-size:clamp(2rem,5vw,3.8rem);font-weight:800;line-height:1.05;letter-spacing:-.02em;margin-bottom:1.2rem;position:relative;z-index:1}
+.cta-h2 em{font-style:normal;color:var(--red)}
+.cta-sub{font-size:.92rem;color:var(--muted);line-height:1.7;margin-bottom:2.5rem;position:relative;z-index:1}
+.cta-actions{display:flex;justify-content:center;gap:1rem;flex-wrap:wrap;position:relative;z-index:1}
+
+/* =============================================
+   FOOTER
+   ============================================= */
+footer{border-top:1px solid var(--border);padding:2.5rem 5vw;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1.5rem;position:relative;z-index:2}
+.footer-logo{font-family:var(--font-head);font-size:1.2rem;font-weight:800;letter-spacing:-.02em;text-decoration:none;color:var(--white)}
+.footer-logo span{color:var(--red)}
+.footer-links{display:flex;gap:2rem;list-style:none}
+.footer-links a{font-size:.78rem;color:var(--muted);text-decoration:none;transition:color .2s;letter-spacing:.04em}
+.footer-links a:hover{color:var(--white)}
+.footer-right{display:flex;align-items:center;gap:1.5rem}
+.footer-copy{font-size:.72rem;color:var(--muted);letter-spacing:.08em}
+.soc{display:flex;gap:.8rem}
+.soc a{width:32px;height:32px;border-radius:8px;background:var(--surface);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;text-decoration:none;transition:border-color .2s,transform .2s}
+.soc a:hover{border-color:rgba(255,26,53,.4);transform:translateY(-2px)}
+.soc svg{width:14px;height:14px;fill:var(--muted)}
+
+/* =============================================
+   FLOATING WA BUTTON
+   Ubah href nomor WA
+   ============================================= */
+.wa-float{position:fixed;bottom:2rem;right:2rem;z-index:200;display:flex;align-items:center;gap:.7rem;background:#25D366;border-radius:100px;padding:.75rem 1.4rem .75rem 1rem;text-decoration:none;box-shadow:0 4px 24px rgba(37,211,102,.3);transition:box-shadow .3s,transform .2s}
+.wa-float:hover{box-shadow:0 6px 36px rgba(37,211,102,.5);transform:translateY(-2px)}
+.wa-float svg{width:22px;height:22px;fill:white;flex-shrink:0}
+.wa-float-text{font-size:.78rem;font-weight:600;color:white;letter-spacing:.04em;white-space:nowrap}
+
+/* =============================================
+   REVEAL ANIMATIONS
+   ============================================= */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}
+.reveal.up{opacity:1;transform:translateY(0)}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+
+/* =============================================
+   RESPONSIVE
+   ============================================= */
+@media(max-width:960px){
+  .nav-links{display:none}
+  .burger{display:flex}
+  .nav-wa span{display:none}
+  .bento{grid-template-columns:1fr 1fr;grid-template-rows:auto;gap:8px}
+  .bi:nth-child(1){grid-column:1/3;grid-row:auto;aspect-ratio:16/7;height:auto}
+  .bi:nth-child(2),.bi:nth-child(3),.bi:nth-child(4){grid-column:span 1;aspect-ratio:4/3;height:auto}
+  .bi:nth-child(5){grid-column:1/3;aspect-ratio:16/7;height:auto}
+  .bento .bi{height:auto}
+  .nilai-wrap{grid-template-columns:1fr}
+  .nilai-right{display:none}
+  .steps-track{grid-template-columns:1fr 1fr}
+  .steps-track::before{display:none}
+  .step-card:nth-child(5){grid-column:1/3}
+  .testi-grid{grid-template-columns:1fr}
+  .lokasi-grid{grid-template-columns:1fr}
+  .map-box{min-height:260px}
+  footer{flex-direction:column;text-align:center}
+  .footer-links{justify-content:center}
+  .footer-right{justify-content:center}
+}
+@media(max-width:600px){
+  .hero-stats{gap:1.5rem}
+  .sdiv{display:none}
+  .bento{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;gap:8px;padding:0 5vw}
+  .bento::-webkit-scrollbar{display:none}
+  .bi{min-width:80vw;height:240px;flex-shrink:0;scroll-snap-align:start;aspect-ratio:unset!important}
+  .steps-track{grid-template-columns:1fr}
+  .step-card:nth-child(5){grid-column:auto}
+  .wa-float-text{display:none}
+  .wa-float{padding:.85rem;border-radius:50%}
+  .nilai-cards{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<div class="amb amb-1"></div>
+<div class="amb amb-2"></div>
+<div class="amb amb-3"></div>
+
+<!-- =============================================
+     NAVBAR — Ubah nama brand, link WA, link nav
+     ============================================= -->
+<nav id="nav">
+  <a href="#" class="logo">Galery<span>JKS</span></a>
+  <ul class="nav-links">
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#nilai">Keunggulan</a></li>
+    <li><a href="#proses">Proses</a></li>
+    <li><a href="#lokasi">Lokasi</a></li>
+  </ul>
+  <!-- Ubah nomor WA di href (format: 62xxx tanpa +) -->
+  <a class="nav-wa" href="https://wa.me/6285187253808?text=Halo%20Galery%20JKS%2C%20saya%20mau%20konsultasi." target="_blank">
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+    <span>Konsultasi Gratis</span>
+  </a>
+  <button class="burger" onclick="toggleBurger()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- =============================================
+     HERO
+     Foto hero: CSS .hero-bg > background > url(...)
+     Teks: ubah langsung di bawah
+     ============================================= -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <div class="tag">Workshop Bandung — Est. 2020</div>
+    <!-- Ubah headline -->
+    <h1 class="hero-h1">
+      Livery yang Bikin<br/>
+      Mobilmu <em>Beda</em><br/>
+      <span class="ghost">dari Yang Lain</span>
+    </h1>
+    <!-- Pills deskripsi — tambah/kurangi pill sesuai kebutuhan -->
+    <div class="hero-pills">
+      <span class="pill hot">Custom 100%</span>
+      <span class="pill">Presisi Tinggi</span>
+      <span class="pill">Material Premium</span>
+      <span class="pill">Luar Kota ✓</span>
+    </div>
+    <div class="hero-cta">
+      <!-- Ubah nomor WA di href -->
+      <a class="btn-glow" href="https://wa.me/6285187253808?text=Halo%20Galery%20JKS%2C%20saya%20mau%20konsultasi%20livery%20mobil." target="_blank">
+        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        Konsultasi Gratis
+      </a>
+      <a class="btn-ghost" href="#portfolio">Lihat Portfolio ↓</a>
+    </div>
+  </div>
+
+  <!-- Stats — Ubah angka dan label -->
+  <div class="hero-stats">
+    <div class="stat-item"><div class="stat-num">200<span>+</span></div><div class="stat-label">Project Selesai</div></div>
+    <div class="sdiv"></div>
+    <div class="stat-item"><div class="stat-num">5<span>★</span></div><div class="stat-label">Rating Client</div></div>
+    <div class="sdiv"></div>
+    <div class="stat-item"><div class="stat-num">4<span>+</span></div><div class="stat-label">Tahun Pengalaman</div></div>
+    <div class="sdiv"></div>
+    <div class="stat-item"><div class="stat-num">34<span>+</span></div><div class="stat-label">Kota Dilayani</div></div>
+  </div>
+
+  <div class="scroll-arr"><svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 9l-7 7-7-7"/></svg></div>
+</section>
+
+<!-- Marquee running text -->
+<div class="marquee-strip">
+  <div class="marquee-inner">
+    <span class="mitem">Custom Livery <em>✦</em></span>
+    <span class="mitem">Racing Style <em>✦</em></span>
+    <span class="mitem">Commercial Branding <em>✦</em></span>
+    <span class="mitem">Matte Wrap <em>✦</em></span>
+    <span class="mitem">Galery JKS Bandung <em>✦</em></span>
+    <span class="mitem">Presisi Tinggi <em>✦</em></span>
+    <span class="mitem">Material Premium <em>✦</em></span>
+    <span class="mitem">Custom Livery <em>✦</em></span>
+    <span class="mitem">Racing Style <em>✦</em></span>
+    <span class="mitem">Commercial Branding <em>✦</em></span>
+    <span class="mitem">Matte Wrap <em>✦</em></span>
+    <span class="mitem">Galery JKS Bandung <em>✦</em></span>
+    <span class="mitem">Presisi Tinggi <em>✦</em></span>
+    <span class="mitem">Material Premium <em>✦</em></span>
+  </div>
+</div>
+
+<!-- =============================================
+     PORTFOLIO
+     Foto: CSS .bi:nth-child(N) .bimg > background > url(...)
+     Teks kategori/nama: ubah di HTML .bcat & .bname
+     ============================================= -->
+<section id="portfolio">
+  <div class="port-hd">
+    <div class="reveal">
+      <div class="tag">Hasil Kerja</div>
+      <h2 class="display">Portfolio <em>Terbaik</em></h2>
+    </div>
+    <div class="reveal d1">
+      <!-- Filter kategori — tambah/kurangi tombol sesuai kebutuhan -->
+      <div class="filter-row">
+        <button class="fpill active" onclick="filterPort(this,'all')">Semua</button>
+        <button class="fpill" onclick="filterPort(this,'racing')">Racing</button>
+        <button class="fpill" onclick="filterPort(this,'elegant')">Elegant</button>
+        <button class="fpill" onclick="filterPort(this,'commercial')">Commercial</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="bento">
+    <!-- Item 1 — foto di CSS .bi:nth-child(1) .bimg -->
+    <div class="bi reveal" data-cat="racing">
+      <div class="bimg"></div><div class="bnum">01</div>
+      <div class="bov"><div class="bcat">Racing Style</div><div class="bname">Honda Civic — Full Racing Wrap</div></div>
+    </div>
+    <!-- Item 2 -->
+    <div class="bi reveal d1" data-cat="elegant">
+      <div class="bimg"></div><div class="bnum">02</div>
+      <div class="bov"><div class="bcat">Elegant</div><div class="bname">BMW 3 Series — Matte Black</div></div>
+    </div>
+    <!-- Item 3 -->
+    <div class="bi reveal d2" data-cat="commercial">
+      <div class="bimg"></div><div class="bnum">03</div>
+      <div class="bov"><div class="bcat">Commercial</div><div class="bname">Fleet Branding — Hiace 10 Unit</div></div>
+    </div>
+    <!-- Item 4 -->
+    <div class="bi reveal d1" data-cat="racing">
+      <div class="bimg"></div><div class="bnum">04</div>
+      <div class="bov"><div class="bcat">Racing Style</div><div class="bname">Subaru WRX — Full Livery</div></div>
+    </div>
+    <!-- Item 5 -->
+    <div class="bi reveal d2" data-cat="elegant">
+      <div class="bimg"></div><div class="bnum">05</div>
+      <div class="bov"><div class="bcat">Elegant</div><div class="bname">Mercedes — Chrome Delete</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- =============================================
+     NILAI / KEUNGGULAN
+     Foto: CSS .nilai-img > background > url(...)
+     ============================================= -->
+<section id="nilai">
+  <div class="nilai-wrap">
+    <div>
+      <div class="tag reveal">Kenapa Kami?</div>
+      <h2 class="display reveal">Bukan Sekadar<br/><em>Tempel Stiker</em></h2>
+      <p class="body-muted reveal">Setiap livery dikerjakan dengan riset mendalam, material terbaik, dan presisi detail yang tidak setengah-setengah.</p>
+      <!-- Kartu keunggulan — edit isi di sini -->
+      <div class="nilai-cards">
+        <div class="ncard reveal">
+          <div class="ncard-icon"><svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+          <div class="ncard-title">Desain 100% Custom</div>
+          <div class="ncard-desc">Tanpa template. Setiap desain dibuat dari nol sesuai karakter mobilmu.</div>
+        </div>
+        <div class="ncard reveal d1">
+          <div class="ncard-icon"><svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+          <div class="ncard-title">Proses Cepat</div>
+          <div class="ncard-desc">Terstruktur dan transparan. Kamu tahu setiap tahap progressnya.</div>
+        </div>
+        <div class="ncard reveal d2">
+          <div class="ncard-icon"><svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg></div>
+          <div class="ncard-title">Revisi Gratis</div>
+          <div class="ncard-desc">Belum puas? Revisi termasuk sampai kamu benar-benar suka.</div>
+        </div>
+        <div class="ncard reveal d3">
+          <div class="ncard-icon"><svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87m-4-12a4 4 0 010 7.75"/></svg></div>
+          <div class="ncard-title">Personal & Bisnis</div>
+          <div class="ncard-desc">Dari livery personal hingga fleet branding perusahaan besar.</div>
+        </div>
+      </div>
+    </div>
+    <!-- Foto kanan — Ubah di CSS .nilai-img -->
+    <div class="nilai-right reveal d2">
+      <div class="nilai-img"></div>
+      <div class="float-badge">
+        <!-- Ubah angka di sini -->
+        <div class="fb-num">200+</div>
+        <div class="fb-label">Project Selesai</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =============================================
+     PROSES KERJA — Edit teks langkah di sini
+     ============================================= -->
+<section id="proses">
+  <div class="proses-top reveal">
+    <div class="tag" style="margin:0 auto 1rem">Cara Kerja</div>
+    <h2 class="display">5 Langkah <em>Simpel</em></h2>
+    <p class="body-muted">Dari WhatsApp pertama sampai mobilmu tampil beda — semua terencana rapi.</p>
+  </div>
+  <div class="steps-track">
+    <div class="step-card reveal"><div class="step-dot">01</div><div class="step-title">Konsultasi WA</div><div class="step-desc">Ceritakan mobilmu, referensi, dan tujuan livery.</div></div>
+    <div class="step-card reveal d1"><div class="step-dot">02</div><div class="step-title">Brief & Konsep</div><div class="step-desc">Tim kami buat konsep awal dalam 1–2 hari kerja.</div></div>
+    <div class="step-card reveal d2"><div class="step-dot">03</div><div class="step-title">Preview Desain</div><div class="step-desc">Lihat mockup sebelum produksi. Feedback bebas.</div></div>
+    <div class="step-card reveal d3"><div class="step-dot">04</div><div class="step-title">Revisi Gratis</div><div class="step-desc">Sampai kamu puas, baru lanjut ke produksi.</div></div>
+    <div class="step-card reveal d4"><div class="step-dot">05</div><div class="step-title">Produksi & Pasang</div><div class="step-desc">Cetak presisi, dipasang profesional di Bandung.</div></div>
+  </div>
+</section>
+
+<!-- =============================================
+     TESTIMONI — Ubah teks, nama, & foto (src img)
+     ============================================= -->
+<section id="testimoni">
+  <div class="testi-head reveal">
+    <div class="tag" style="margin:0 auto 1rem">Client Bilang</div>
+    <h2 class="display">Hasil Nyata, <em>Bukti Nyata</em></h2>
+    <p class="body-muted">Lebih dari 200 client sudah percaya dan puas dengan hasil kerja kami.</p>
+  </div>
+  <div class="testi-grid">
+    <div class="tcard reveal">
+      <div class="tcard-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      <p class="tcard-text">Hasil Civic gue di luar ekspektasi. Desainnya detail banget, prosesnya cepet dan timnya responsif. Banyak yang nanya livery-nya di mana!</p>
+      <div class="tcard-author">
+        <!-- Ganti src foto -->
+        <img class="tcard-avatar" src="https://i.pravatar.cc/80?img=11" alt="Dafi R"/>
+        <div><div class="tcard-name">Dafi R.</div><div class="tcard-sub">Honda Civic — Racing Livery</div></div>
+      </div>
+    </div>
+    <div class="tcard reveal d1">
+      <div class="tcard-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      <p class="tcard-text">Fleet 10 unit kendaraan kantor kami sekarang terlihat profesional dan konsisten. Komunikasi sangat membantu dari awal sampai selesai.</p>
+      <div class="tcard-author">
+        <img class="tcard-avatar" src="https://i.pravatar.cc/80?img=32" alt="Ari S"/>
+        <div><div class="tcard-name">Ari S.</div><div class="tcard-sub">Fleet 10 Unit — Commercial Branding</div></div>
+      </div>
+    </div>
+    <div class="tcard reveal d2">
+      <div class="tcard-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      <p class="tcard-text">Harga worth it banget sama kualitasnya. Udah 8 bulan masih bagus, nggak ada yang angkat. Recommend banget buat yang mau upgrade mobilnya.</p>
+      <div class="tcard-author">
+        <img class="tcard-avatar" src="https://i.pravatar.cc/80?img=53" alt="Reza P"/>
+        <div><div class="tcard-name">Reza P.</div><div class="tcard-sub">Subaru WRX — Full Livery</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =============================================
+     LOKASI
+     Maps: Ganti src iframe di bawah
+     ============================================= -->
+<section id="lokasi">
+  <div class="lokasi-grid">
+    <div>
+      <div class="tag reveal">Temukan Kami</div>
+      <h2 class="display reveal">Workshop di<br/><em>Bandung</em></h2>
+      <div class="lokasi-info-cards">
+        <!-- Ubah isi kontak di sini -->
+        <div class="lcard reveal"><div class="lcard-icon"><svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg></div><div><div class="lcard-label">Alamat</div><div class="lcard-val">Bandung, Jawa Barat, Indonesia</div></div></div>
+        <div class="lcard reveal d1"><div class="lcard-icon"><svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 12a19.79 19.79 0 01-3.07-8.67A2 2 0 012 1.18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.07a16 16 0 006.05 6.05l1.25-1.25a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg></div><div><div class="lcard-label">WhatsApp Business</div><div class="lcard-val">+62 851-8725-3808</div></div></div>
+        <div class="lcard reveal d2"><div class="lcard-icon"><svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div><div><div class="lcard-label">Instagram</div><div class="lcard-val">@galeryjks</div></div></div>
+        <div class="lcard reveal d3"><div class="lcard-icon"><svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg></div><div><div class="lcard-label">Luar Kota</div><div class="lcard-val">Desain & kirim file ke seluruh Indonesia</div></div></div>
+      </div>
+    </div>
+    <!-- Google Maps — Ubah src iframe di sini -->
+    <div class="map-box reveal d2">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126748.62407451634!2d107.55430999999999!3d-6.9034443!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68e6398252477f%3A0x146a1f93d3e815b2!2sBandung%2C%20Jawa%20Barat!5e0!3m2!1sid!2sid!4v1715000000000!5m2!1sid!2sid"
+        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        title="Galery JKS Workshop Bandung"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- =============================================
+     CTA PENUTUP — Ubah teks dan nomor WA
+     ============================================= -->
+<section id="cta-final">
+  <div class="cta-card reveal">
+    <div class="tag">Mulai Sekarang</div>
+    <h2 class="cta-h2">Siap Bikin Mobilmu<br/>Jadi Lebih <em>Menonjol?</em></h2>
+    <p class="cta-sub">Konsultasi gratis, tanpa biaya, tanpa komitmen.<br/>Kirim foto mobilmu & kami siap bantu wujudkan.</p>
+    <div class="cta-actions">
+      <!-- Ubah nomor WA -->
+      <a class="btn-glow" href="https://wa.me/6285187253808?text=Halo%20Galery%20JKS%2C%20saya%20mau%20konsultasi%20livery%20mobil." target="_blank">
+        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        WhatsApp Sekarang
+      </a>
+      <!-- Ubah link IG -->
+      <a class="btn-ghost" href="https://instagram.com/galeryjks" target="_blank">Lihat Instagram →</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <a href="#" class="footer-logo">Galery<span>JKS</span></a>
+  <ul class="footer-links">
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#nilai">Keunggulan</a></li>
+    <li><a href="#proses">Proses</a></li>
+    <li><a href="#lokasi">Lokasi</a></li>
+  </ul>
+  <div class="footer-right">
+    <div class="soc">
+      <a href="https://instagram.com/galeryjks" target="_blank" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
+      <a href="https://wa.me/6285187253808" target="_blank" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+    </div>
+    <span class="footer-copy">© 2025 Galery JKS</span>
+  </div>
+</footer>
+
+<!-- Floating WA — Ubah nomor di href -->
+<a class="wa-float" href="https://wa.me/6285187253808?text=Halo%20Galery%20JKS%2C%20saya%20mau%20konsultasi." target="_blank" aria-label="Chat WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+  <span class="wa-float-text">Chat Sekarang</span>
+</a>
+
+<script>
+/* Navbar scroll */
+const nav=document.getElementById('nav');
+window.addEventListener('scroll',()=>nav.classList.toggle('solid',window.scrollY>60));
+
+/* Burger mobile — full screen overlay */
+let menuOpen=false;
+function toggleBurger(){
+  const links=document.querySelector('.nav-links');
+  menuOpen=!menuOpen;
+  links.style.cssText=menuOpen?
+    'display:flex;flex-direction:column;position:fixed;inset:0;background:rgba(5,5,8,.97);justify-content:center;align-items:center;gap:3rem;z-index:100;backdrop-filter:blur(20px)':
+    '';
+}
+
+/* Portfolio filter */
+function filterPort(btn,cat){
+  document.querySelectorAll('.fpill').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.bi').forEach(item=>{
+    const show=cat==='all'||item.dataset.cat===cat;
+    item.style.opacity=show?'1':'0.15';
+    item.style.pointerEvents=show?'auto':'none';
+  });
+}
+
+/* Scroll reveal */
+const io=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('up');io.unobserve(e.target)}});
+},{threshold:0.1});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
